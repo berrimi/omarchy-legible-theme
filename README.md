@@ -10,18 +10,17 @@ A strictly monochrome Omarchy theme built for reading. Every colour is a neutral
 
 Four pixel-art wallpapers, each with a 6 s intro and a seamless live loop. All art uses only the theme's own greys.
 
-| | scene | loop |
-|---|---|---|
-| 1 | moon | twinkling stars, drifting clouds, a shooting star |
-| 2 | ridges | parallax clouds, birds |
-| 3 | lighthouse | sweeping beam, waves |
-| 4 | pines | falling snow, cabin smoke |
+|     | scene      | loop                                              |
+| --- | ---------- | ------------------------------------------------- |
+| 1   | moon       | twinkling stars, drifting clouds, a shooting star |
+| 2   | ridges     | parallax clouds, birds                            |
+| 3   | lighthouse | sweeping beam, waves                              |
+| 4   | pines      | falling snow, cabin smoke                         |
 
 ## Install
 
 ```
-git clone <repo-url> ~/.config/omarchy/themes/legible
-omarchy theme set legible
+omarchy theme install https://github.com/berrimi/omarchy-legible-theme
 ```
 
 Loops pause on battery or with animations off, as with every Omarchy theme.
