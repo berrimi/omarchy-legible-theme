@@ -3,33 +3,38 @@
 # Body text sits at APCA Lc -84 (12:1); nothing exceeds about Lc -91, where light-on-dark starts to halate.
 mode = "dark"
 
-accent             = "#e8e8e8"   # active borders and focus: the brightest step
-selection          = "#474747"   # selected text on it reads at 7.6:1
-muted              = "#868686"   # dividers, placeholders, ANSI 8: 4.5:1, never dimmer
+accent = "#e2e2e2"
+selection = "#474747"
+selection_foreground = "#e8e8e8"
+muted = "#868686"
 
-background         = "#1f1f1f"
-dark_background    = "#191919"
-darker_background  = "#111111"
+background = "#1f1f1f"
+dark_background = "#191919"
+darker_background = "#111111"
 lighter_background = "#2a2a2a"
 
-foreground         = "#dddddd"   # body text
-dark_foreground    = "#b6b6b6"   # comments: Lc -61
-light_foreground   = "#e2e2e2"
-bright_foreground  = "#e8e8e8"   # cursor, selected text
+foreground = "#dddddd"
+dark_foreground = "#b6b6b6"
+light_foreground = "#e2e2e2"
+bright_foreground = "#e8e8e8"
 
-# Hue is replaced by lightness, 4 L* apart. Errors get the brightest step, so urgent stays loudest.
-red                = "#e2e2e2"
-orange             = "#d7d7d7"
-yellow             = "#cccccc"
-green              = "#c1c1c1"
-cyan               = "#b6b6b6"
-blue               = "#ababab"
-magenta            = "#a0a0a0"
-brown              = "#969696"
+red = "#e2e2e2"
+yellow = "#cccccc"
+orange = "#d7d7d7"
+green = "#c1c1c1"
+cyan = "#b6b6b6"
+blue = "#ababab"
+magenta = "#a0a0a0"
+brown = "#969696"
 
-bright_red         = "#e8e8e8"
-bright_yellow      = "#d7d7d7"
-bright_green       = "#cccccc"
-bright_cyan        = "#c1c1c1"
-bright_blue        = "#b6b6b6"
-bright_magenta     = "#ababab"
+bright_red = "#e8e8e8"
+bright_yellow = "#d7d7d7"
+bright_green = "#cccccc"
+bright_cyan = "#c1c1c1"
+bright_blue = "#b6b6b6"
+bright_magenta = "#ababab"
+
+active_border_color = "#e2e2e2"
+active_tab_background = "#303030"
+hyprland_active_border = "#e2e2e2"
+hyprland_inactive_border = "#3e3e3e"
