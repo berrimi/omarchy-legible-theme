@@ -1,5 +1,7 @@
 # legible
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/legible)
+
 A strictly monochrome Omarchy theme built for reading. Every colour is a neutral grey (R=G=B), spaced evenly in perceived lightness, so hue never carries meaning and nothing is lost to colour vision differences.
 
 - Body text `#dddddd` on `#1f1f1f`: APCA Lc -84, 12:1. Nothing is brighter than about Lc -91, where light-on-dark text starts to bloom.
