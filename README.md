@@ -26,3 +26,7 @@ omarchy theme install https://github.com/berrimi/omarchy-legible-theme
 ```
 
 Loops pause on battery or with animations off, as with every Omarchy theme.
+
+---
+
+Licensed under the [MIT License](LICENSE).
